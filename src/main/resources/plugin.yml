@@ -1,0 +1,63 @@
+name: AnarchyCore
+version: ${project.version}
+main: site.choice21.anarchy.AnarchyCore
+api-version: '1.21'
+folia-supported: true
+authors: [choice21]
+website: https://choice21.site
+description: Core plugin for Anarchy servers
+
+permissions:
+  anarchycore.*:
+    description: Gives access to all AnarchyCore commands
+    default: op
+    children:
+      anarchycore.admin: true
+      anarchycore.deathban.bypass: true
+      anarchycore.deathban.manage: true
+      anarchycore.trust.manage: true
+      anarchycore.bloodstains.clean: true
+  
+  anarchycore.admin:
+    description: Gives access to admin commands
+    default: op
+    
+  anarchycore.deathban.bypass:
+    description: Allows bypassing the deathban system
+    default: op
+    
+  anarchycore.deathban.manage:
+    description: Allows managing the deathban system
+    default: op
+    
+  anarchycore.trust.manage:
+    description: Allows managing trust system
+    default: true
+    
+  anarchycore.bloodstains.clean:
+    description: Allows cleaning bloodstains
+    default: true
+
+commands:
+  anarchycore:
+    description: Main command for AnarchyCore
+    aliases: [acore, anarchy]
+    permission: anarchycore.admin
+    usage: /<command> [reload|version|deathban]
+    
+  trust:
+    description: Manage player trust
+    usage: /<command> <player>
+    
+  leaderboard:
+    description: Show player statistics leaderboards
+    aliases: [lb]
+    usage: /<command>
+    
+  stats:
+    description: Show player statistics GUI
+    usage: /<command>
+    
+  farlands:
+    description: Teleport to the Far Lands world
+    usage: /<command>

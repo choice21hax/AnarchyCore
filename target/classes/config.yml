@@ -1,0 +1,51 @@
+database:
+  type: sqlite
+  name: anarchydb # .sqlite
+
+features:
+  chatlimit:
+  deathban: true
+  bloodstains: true
+  trust: true
+  invisibility: true
+  spawnprot: true
+  disablemobcap: true
+  farlands: true
+
+chatlimit:
+  blocks: 50 # blocks around the player to broadcast
+  msgallowed: true # MSG to anyone in the world
+  shoutenabled: true
+  shoutblocks: 150
+  shoutprefix: "!"
+
+deathban:
+  deathtillban: 1
+  # In Minutes
+  deathtime: 480
+  deathcmd: ban {player} {duration}m You have been banned since you have been killed
+  revivecmd: unban {player} You have been unbanned since you have been revived
+  deathbanops: true
+
+bloodstains:
+  material: "minecraft:redstone"
+  cleanable: true # right click to clean
+
+trust:
+  bounties: true
+  startingtrust: 0
+
+invisibility:
+  hidenameinchat: true
+
+spawnprot:
+  time: 15s
+
+disablemobcap:
+  monsters: true
+  mobs: true
+
+farlands:
+  buildable: true
+  bugged: false
+  
